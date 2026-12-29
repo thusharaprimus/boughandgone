@@ -1,12 +1,37 @@
-{"groups": [
-  {"name": "Grew Up in the 70's and 80's (1.3M members, US)", "url": "https://www.facebook.com/groups/grewup/", "rules": "No self-promotion or links. On-topic posts only."},
-  {"name": "Grew up in the 70's and 80's (248K members)", "url": "https://www.facebook.com/groups/795168619838286/", "rules": "No self-promotion or links. Stay on topic."}
+{
+ "groups": [
+  {
+   "name": "Grew Up in the 70's and 80's (1.3M members, US)",
+   "url": "https://www.facebook.com/groups/grewup/",
+   "rules": "No self-promotion or links. On-topic posts only."
+  },
+  {
+   "name": "Grew up in the 70's and 80's (248K members)",
+   "url": "https://www.facebook.com/groups/795168619838286/",
+   "rules": "No self-promotion or links. Stay on topic."
+  }
  ],
  "posts": [
-  {"text": "Who else had a waterbed in the 80s? Did yours ever leak, or did you just get tired of filling it with a garden hose?", "status": "waiting for user OK"},
-  {"text": "Was there a piano in your house growing up? Did anyone actually play it, and where is it now?", "status": "waiting for user OK"},
-  {"text": "Did your family ever eat at a cafeteria like Luby's, Morrison's or K&W? What was always on your tray?", "status": "waiting for user OK"},
-  {"text": "What was the motel on your family's road trips? I still remember the signs with the neon and the swimming pool.", "status": "waiting for user OK"},
-  {"text": "Did anyone else's dad have a little Honda motorcycle in the garage? What happened to it?", "status": "waiting for user OK"}
+  {
+   "text": "Who else had a waterbed in the 80s? Did yours ever leak, or did you just get tired of filling it with a garden hose?",
+   "status": "waiting for user OK"
+  },
+  {
+   "text": "Was there a piano in your house growing up? Did anyone actually play it, and where is it now?",
+   "status": "waiting for user OK"
+  },
+  {
+   "text": "Did your family ever eat at a cafeteria like Luby's, Morrison's or K&W? What was always on your tray?",
+   "status": "waiting for user OK"
+  },
+  {
+   "text": "What was the motel on your family's road trips? Who remembers the neon signs and the little swimming pool out front?",
+   "status": "waiting for user OK"
+  },
+  {
+   "text": "Did your dad or uncle have a little Honda motorcycle in the garage in the 70s? What happened to it?",
+   "status": "waiting for user OK"
+  }
  ],
- "rule": "Post as the Bought And Gone page, no links, at most one group post per day, rotate groups, reply kindly to comments. Never the same text in two groups on the same day."}
+ "rule": "Post as the Bought And Gone page, no links, at most one group post per day, rotate groups, reply kindly to comments. Never the same text in two groups on the same day."
+}
