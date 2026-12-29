@@ -1,37 +1,82 @@
 {
  "groups": [
   {
-   "name": "Grew Up in the 70's and 80's (1.3M members, US)",
-   "url": "https://www.facebook.com/groups/grewup/",
-   "rules": "No self-promotion or links. On-topic posts only."
+   "name": "Grew Up in the 70's and 80's (1.3M, US)",
+   "url": "https://www.facebook.com/groups/grewup/"
   },
   {
-   "name": "Grew up in the 70's and 80's (248K members)",
-   "url": "https://www.facebook.com/groups/795168619838286/",
-   "rules": "No self-promotion or links. Stay on topic."
+   "name": "Grew up in the 70's and 80's (248K)",
+   "url": "https://www.facebook.com/groups/795168619838286/"
+  },
+  {
+   "name": "1970s Memories by DoYouRemember.com (1.5M)",
+   "note": "participant questions to answer"
+  },
+  {
+   "name": "1980s Memories by DoYouRemember.com (446K)",
+   "note": "participant questions to answer"
+  },
+  {
+   "name": "1960s Memories by DoYouRemember.com (1M)",
+   "note": "participant questions to answer"
+  },
+  {
+   "name": "GenX Only (3.4M)"
+  },
+  {
+   "name": "Do You Remember (247K)"
+  },
+  {
+   "name": "BABY BOOMERS (1946 - 1964) by Jukebox Nostalgia (2M)",
+   "note": "participant questions to answer"
+  },
+  {
+   "name": "Baby Boomers (1946 to 1964) (158K)"
+  },
+  {
+   "name": "Baby Boomer Memories of the 1946-1964 Era (22K)"
+  },
+  {
+   "name": "Boomer Memories (53K)"
+  },
+  {
+   "name": "Historic Route 66 (549K)",
+   "note": "participant questions to answer; motel and road trip posts only"
+  },
+  {
+   "name": "Route 66 Travelers (45K)",
+   "note": "participant questions to answer; motel and road trip posts only"
   }
  ],
  "posts": [
   {
    "text": "Who else had a waterbed in the 80s? Did yours ever leak, or did you just get tired of filling it with a garden hose?",
-   "status": "waiting for user OK"
+   "status": "posted in grewup 30 Dec"
   },
   {
    "text": "Was there a piano in your house growing up? Did anyone actually play it, and where is it now?",
-   "status": "waiting for user OK"
+   "status": "approved by user"
   },
   {
    "text": "Did your family ever eat at a cafeteria like Luby's, Morrison's or K&W? What was always on your tray?",
-   "status": "waiting for user OK"
+   "status": "approved by user"
   },
   {
    "text": "What was the motel on your family's road trips? Who remembers the neon signs and the little swimming pool out front?",
-   "status": "waiting for user OK"
+   "status": "approved by user"
   },
   {
    "text": "Did your dad or uncle have a little Honda motorcycle in the garage in the 70s? What happened to it?",
-   "status": "waiting for user OK"
+   "status": "approved by user"
   }
  ],
- "rule": "Post as the Bought And Gone page, no links, at most one group post per day, rotate groups, reply kindly to comments. Never the same text in two groups on the same day."
+ "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts.",
+ "posted": [
+  {
+   "group": "Grew Up in the 70's and 80's (1.3M, US)",
+   "post": 0,
+   "date": "30 Dec 2026 01:55",
+   "status": "pending admin approval"
+  }
+ ]
 }
