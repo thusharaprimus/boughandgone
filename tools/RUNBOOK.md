@@ -23,3 +23,10 @@ After a long video finishes processing (can be a later run): upload captions wit
 If verification is approved: set each Short's Related video to its set's long video (the item with the same "set" whose file starts with video-).
 
 At the end, tell the user in simple English what was uploaded and for which dates, and anything that failed.
+
+# Daily Facebook step (every run)
+Built-in browser tab tab-2 (resize 1300x950). Page: https://www.facebook.com/profile.php?id=61598178633421 (stay switched into the Bought And Gone page; if it shows the personal profile, use "Switch Now").
+1. Posts: in /home/claude/clips/fb_posts.json, schedule every post dated today or tomorrow that has no "done" and whose link is known (for <LINK> items, find the video's id in YouTube Studio; skip if not public yet). Composer: click "What's on your mind?", type the text with real typing, wait 4 s for the link preview, Next, Next, Scheduling options, Schedule for later, pick the date in the calendar, triple-click the Time box and click the option with the time (24h, Sri Lanka time), Done, Schedule. Mark "done": true in the json.
+2. Reels: open the page's Reels tab. For any Reel with no caption, use "..." > Edit reel, add the matching caption from /mnt/user-data/outputs/fb/reels/Reel captions.txt, Next, Save.
+3. Write 3 more posts into fb_posts.json when fewer than 3 future posts remain (facts only from our scripts and upload.json descriptions, end with a question, link to a public video).
+4. Groups: see "US groups" notes in the plan doc tab "Posts to share". Never post the same text twice, at most one group post a day, only where group rules allow links or promotion.
