@@ -106,7 +106,7 @@
    "status": "approved by user"
   }
  ],
- "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts. Comment as the page on posts from followed pages when we have a true, related fact (no links), at most 3 comments a night. When joining new groups, prefer big English-language groups (ideally 1M+ members) on wider topics too: history, facts, classic cars, business stories, Americana. Skip groups based outside the US/UK.",
+ "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts. Comment as the page on posts from followed pages when we have a true, related fact (no links), at most 3 comments a night. When joining new groups, prefer big English-language groups (ideally 1M+ members) on wider topics too: history, facts, classic cars, business stories, Americana. Skip groups based outside the US/UK. Promotion groups (promo_groups) allow links: share one new video or Reel per group every 2-3 days, different text each time. Never join sub-for-sub or view-for-view exchanges.",
  "posted": [
   {
    "group": "Grew Up in the 70's and 80's (1.3M, US)",
@@ -119,6 +119,24 @@
    "post": "slideshow Reel 1833046321241222 + question",
    "date": "30 Dec 2026 08:58",
    "status": "submitted for admin approval"
+  },
+  {
+   "group": "Promote your YouTube Channel",
+   "post": "channel intro + motorcycles link",
+   "date": "30 Dec 09:05",
+   "status": "live"
+  },
+  {
+   "group": "YouTube Promotion Group",
+   "post": "piano Reel share",
+   "date": "30 Dec 09:08",
+   "status": "pending approval"
+  },
+  {
+   "group": "YouTube Promotion & Growth",
+   "post": "waterbed video link",
+   "date": "30 Dec 09:10",
+   "status": "live"
   }
  ],
  "lessons": "30 Dec: the 1.3M group declined our text question from a new page. In these groups, old-photo posts (e.g. a Kmart 1976 photo: 21.7K reactions) do far better than text. So: prefer groups under ~250K where admins approve more, post a question together with one of our own pictures when the user has uploaded it to the page, and add helpful comments (a true fact, no link) on popular posts about our topics.",
@@ -142,5 +160,22 @@
  "reels": {
   "4214894968814771": "piano Short, captioned",
   "1833046321241222": "5-picture slideshow, captioned"
- }
+ },
+ "promo_groups": [
+  {
+   "name": "Promote your YouTube Channel (268K)",
+   "url": "https://www.facebook.com/groups/508911626852218/",
+   "rules": "only no porn"
+  },
+  {
+   "name": "YouTube Promotion Group (247K)",
+   "url": "https://www.facebook.com/groups/544653299758763/",
+   "rules": "none listed; posts need admin approval"
+  },
+  {
+   "name": "YouTube Promotion & Growth (188K)",
+   "url": "https://www.facebook.com/groups/youtubesub12/",
+   "rules": "none shown"
+  }
+ ]
 }
