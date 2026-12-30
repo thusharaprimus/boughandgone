@@ -1,7 +1,7 @@
 # Daily Studio uploads (videos 06-14)
 
 Data: /home/claude/clips/upl06-14.json. Each item has file, title, desc, tags, date, time (Sri Lanka), pl (playlist name start), thumb, cap, upload_day, and gets "done": "<YouTube id>" when finished (write it back to the json).
-Upload only the items whose upload_day is today, max 7 uploads in 24 hours in total (count the clip Shorts too).
+Upload only the items whose upload_day is today or earlier and not done. The channel is verified since 30 Dec, so up to about 12 uploads in 24 hours is fine.
 
 Built-in browser tab `seed`, resize to 1300x950 first, back to preset desktop at the end. Never touch tab-1.
 
@@ -30,3 +30,12 @@ Built-in browser tab tab-2 (resize 1300x950). Page: https://www.facebook.com/pro
 2. Reels: open the page's Reels tab. For any Reel with no caption, use "..." > Edit reel, add the matching caption from /mnt/user-data/outputs/fb/reels/Reel captions.txt, Next, Save.
 3. Write 3 more posts into fb_posts.json when fewer than 3 future posts remain (facts only from our scripts and upload.json descriptions, end with a question, link to a public video).
 4. Groups: follow /home/claude/clips/fb_group_posts.json ("rule", "groups", "posts", "posted"). Record every group post in "posted".
+
+# Studio UI as of 30 Dec evening (viewport 1300x950, screenshot frame 935x683)
+- Steps are now Details / Video elements / Initial check / Visibility.
+- Playlist: after clicking the playlists dropdown, the list shows checkboxes next to labels like "Home and Family: ...". Find the leaf element whose text starts with "<pl>:" and click the checkbox in its row, then the "Done" button.
+- Visibility page: the Schedule card is collapsed. Real click (511,450) to open it. Then date box (230,403); JS insertText into the visible ytcp-date-picker input; real click (205,399) and Enter. Time box (343,403), then JS click the tp-yt-paper-item with the time. Time zone (430,403), then (475,19) "(GMT+0530) Local Time". Zoom [157,312,541,455] to check. Click Schedule (761,623). A "We're still checking your content" notice appears: click Got it (587,413). Then the "Video scheduled" dialog confirms the date.
+- Always take a screenshot first after navigating so clicks have a frame.
+# After each upload (verification approved 30 Dec)
+- Shorts: open studio.youtube.com/video/<id>/edit, click #linked-video-editor-link, click the parent of the leaf whose text is the long video's title, then ytcp-button#save. Long video titles: "Why America Stopped Buying Pianos" etc.; for sets 06-14 use the set's long video title (only once it is public or scheduled; it shows in the picker).
+- Long videos: post a question comment as the channel once public and pin it (comment menu > Pin > Pin).
