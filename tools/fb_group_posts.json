@@ -46,6 +46,27 @@
   {
    "name": "Route 66 Travelers (45K)",
    "note": "participant questions to answer; motel and road trip posts only"
+  },
+  {
+   "name": "The Golden Age of Department Stores (64K)"
+  },
+  {
+   "name": "Department Stores Remembered (50K, participant questions)"
+  },
+  {
+   "name": "Back to the 70s (239K)"
+  },
+  {
+   "name": "1960s Memories (112K)"
+  },
+  {
+   "name": "1950s Memories by DoYouRemember.com (491K, participant questions)"
+  },
+  {
+   "name": "Anything 1920s, 1930s, 1940s, 1950s and 1960s (65K)"
+  },
+  {
+   "name": "1950s America (143K)"
   }
  ],
  "posts": [
@@ -70,7 +91,7 @@
    "status": "approved by user"
   }
  ],
- "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts.",
+ "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts. Comment as the page on posts from followed pages when we have a true, related fact (no links), at most 3 comments a night.",
  "posted": [
   {
    "group": "Grew Up in the 70's and 80's (1.3M, US)",
@@ -79,5 +100,13 @@
    "status": "declined or removed by admins (not visible on 30 Dec 08:30)"
   }
  ],
- "lessons": "30 Dec: the 1.3M group declined our text question from a new page. In these groups, old-photo posts (e.g. a Kmart 1976 photo: 21.7K reactions) do far better than text. So: prefer groups under ~250K where admins approve more, post a question together with one of our own pictures when the user has uploaded it to the page, and add helpful comments (a true fact, no link) on popular posts about our topics."
+ "lessons": "30 Dec: the 1.3M group declined our text question from a new page. In these groups, old-photo posts (e.g. a Kmart 1976 photo: 21.7K reactions) do far better than text. So: prefer groups under ~250K where admins approve more, post a question together with one of our own pictures when the user has uploaded it to the page, and add helpful comments (a true fact, no link) on popular posts about our topics.",
+ "pages_followed": [
+  "Do You Remember? (7M)",
+  "Vintage Everyday (236K)",
+  "CNBC Make It (1M)",
+  "Retro American Nostalgia (20K)",
+  "Retro & Nostalgia (10K)",
+  "Retro Nostalgia (30K)"
+ ]
 }
