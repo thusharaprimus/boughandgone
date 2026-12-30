@@ -39,3 +39,6 @@ Built-in browser tab tab-2 (resize 1300x950). Page: https://www.facebook.com/pro
 # After each upload (verification approved 30 Dec)
 - Shorts: open studio.youtube.com/video/<id>/edit, click #linked-video-editor-link, click the parent of the leaf whose text is the long video's title, then ytcp-button#save. Long video titles: "Why America Stopped Buying Pianos" etc.; for sets 06-14 use the set's long video title (only once it is public or scheduled; it shows in the picker).
 - Long videos: post a question comment as the channel once public and pin it (comment menu > Pin > Pin).
+
+## Note (30 Dec): Related video
+The Related video list shows only PUBLIC videos. A Short can be linked to its long video only after the long video goes public. Items with `related_todo` in upl06-14.json still need this.

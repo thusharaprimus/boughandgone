@@ -11,7 +11,10 @@
   "set": "06",
   "pl": "Home and Family",
   "upload_day": "Dec 31",
-  "done": "uploaded 30 Dec (id: check Studio content list); captions and end screen still to do"
+  "done": "uploaded 30 Dec (id: check Studio content list); captions and end screen still to do",
+  "id": "gjs8tKF2D7k",
+  "captions_done": true,
+  "endscreen_done": true
  },
  {
   "file": "short-26.mp4",
@@ -24,7 +27,10 @@
   "cap": null,
   "set": "06",
   "pl": "Home and Family",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "HW-klptEz8E",
+  "related_todo": "link to gjs8tKF2D7k after 13 Jan (only public videos can be picked)"
  },
  {
   "file": "short-27.mp4",
@@ -37,7 +43,10 @@
   "cap": null,
   "set": "06",
   "pl": "Home and Family",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "zXt1SmvjrMA",
+  "related_todo": "link to gjs8tKF2D7k after 13 Jan (only public videos can be picked)"
  },
  {
   "file": "short-28.mp4",
@@ -50,7 +59,10 @@
   "cap": null,
   "set": "06",
   "pl": "Home and Family",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "JVKBqrzUpXc",
+  "related_todo": "link to gjs8tKF2D7k after 13 Jan (only public videos can be picked)"
  },
  {
   "file": "video-07.mp4",
