@@ -1,22 +1,63 @@
 [
- {"date": "1 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=ZJi_SrRNLRc",
-  "text": "In 1963, a college student turned in a class assignment: one line for an ad.\n\n\"You meet the nicest people on a Honda.\"\n\nThat line ran in America's biggest magazines, and it sold motorcycles to people who had never wanted one. Sales went from about 150,000 a year to 1.5 million in ten years.\n\nDid you ever ride a little Honda?\n\nFull story: https://www.youtube.com/watch?v=ZJi_SrRNLRc"},
- {"date": "2 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=ZoyO6bYZ8iU",
-  "text": "By 1982, one of America's great piano makers earned only 3% of its money from pianos.\n\nBaldwin had turned itself into a finance company: savings and loans, insurance, annuities. In 1983 it went bankrupt with about $9 billion in liabilities. At the time, the biggest bankruptcy in US history.\n\nThe twist: the piano business itself survived.\n\nFull story: https://www.youtube.com/watch?v=ZoyO6bYZ8iU"},
- {"date": "3 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=AJ90YFPLneE",
-  "text": "The waterbed started as a chair.\n\nIn 1968, a design student tried filling a vinyl bag with cornstarch. Then Jell-O. Then water. Waterbeds became a $2 billion industry.\n\nHe finally won $4.8 million in court in 1991, after his patent had already run out.\n\nFull story: https://www.youtube.com/watch?v=AJ90YFPLneE"},
- {"date": "4 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=ZJi_SrRNLRc",
-  "text": "In February 2009, Harley-Davidson borrowed $300 million from Warren Buffett's company.\n\nThe interest rate: 15%. About what you'd pay on a credit card.\n\nHarley survived. But by 2018, three used Harleys were selling for every new one.\n\nWould you buy a motorcycle new or used?\n\nFull story: https://www.youtube.com/watch?v=ZJi_SrRNLRc"},
- {"date": "5 Jan 2027", "time": "22:30", "link": "",
-  "text": "Quick question for everyone:\n\nWhat is one thing your parents bought that almost nobody buys anymore?\n\nThe best answers might become our next videos."},
- {"date": "6 Jan 2027", "time": "22:30", "link": "VIDEO 04 (cafeterias): find its YouTube id in Studio once public on 6 Jan",
-  "text": "Fast food usually gets the blame for killing the cafeteria. But the numbers tell a different story.\n\nBetween 1995 and 1999, one big cafeteria chain's sales went up almost 20%, while its profit fell more than 20%.\n\nWhat was always on your tray, and in which town?\n\nFull story: <LINK>"},
- {"date": "7 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=ZoyO6bYZ8iU",
-  "text": "In 1909, America bought one new piano for every 248 people.\n\nToday it's about one for every 19,000.\n\nPeople still want to play. They just don't want 800 pounds of wood and iron in the front room. Digital pianos now outsell acoustic ones more than 10 to 1.\n\nDo you play?\n\nFull story: https://www.youtube.com/watch?v=ZoyO6bYZ8iU"},
- {"date": "8 Jan 2027", "time": "22:30", "link": "https://www.youtube.com/watch?v=AJ90YFPLneE",
-  "text": "A king size waterbed held around 200 gallons of water. That's more than 1,600 pounds on your bedroom floor.\n\nYou filled it with a garden hose, heated it all year, and your landlord might ban it.\n\nAnd in 1987, more than 1 in 5 new mattresses in America was a waterbed anyway.\n\nFull story: https://www.youtube.com/watch?v=AJ90YFPLneE"},
- {"date": "9 Jan 2027", "time": "22:30", "link": "VIDEO 05 (motels): find its YouTube id in Studio once public on 9 Jan",
-  "text": "The Interstates started in 1956. But the number of American motels kept climbing until 1964.\n\nSo the new highway is only part of the story of the roadside motel. The rest is about money: what a room cost to build, and why lenders liked the chains.\n\nWhich motel do you still remember, and what was on the sign?\n\nFull story: <LINK>"},
- {"date": "10 Jan 2027", "time": "22:30", "link": "",
-  "text": "Which store from your childhood is gone now?\n\nTell us the name and the town. We read every answer."}
+ {
+  "date": "1 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=ZJi_SrRNLRc",
+  "text": "In 1963, a college student turned in a class assignment: one line for an ad.\n\n\"You meet the nicest people on a Honda.\"\n\nThat line ran in America's biggest magazines, and it sold motorcycles to people who had never wanted one. Sales went from about 150,000 a year to 1.5 million in ten years.\n\nDid you ever ride a little Honda?\n\nFull story: https://www.youtube.com/watch?v=ZJi_SrRNLRc",
+  "done": true
+ },
+ {
+  "date": "2 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=ZoyO6bYZ8iU",
+  "text": "By 1982, one of America's great piano makers earned only 3% of its money from pianos.\n\nBaldwin had turned itself into a finance company: savings and loans, insurance, annuities. In 1983 it went bankrupt with about $9 billion in liabilities. At the time, the biggest bankruptcy in US history.\n\nThe twist: the piano business itself survived.\n\nFull story: https://www.youtube.com/watch?v=ZoyO6bYZ8iU"
+ },
+ {
+  "date": "3 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=AJ90YFPLneE",
+  "text": "The waterbed started as a chair.\n\nIn 1968, a design student tried filling a vinyl bag with cornstarch. Then Jell-O. Then water. Waterbeds became a $2 billion industry.\n\nHe finally won $4.8 million in court in 1991, after his patent had already run out.\n\nFull story: https://www.youtube.com/watch?v=AJ90YFPLneE"
+ },
+ {
+  "date": "4 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=ZJi_SrRNLRc",
+  "text": "In February 2009, Harley-Davidson borrowed $300 million from Warren Buffett's company.\n\nThe interest rate: 15%. About what you'd pay on a credit card.\n\nHarley survived. But by 2018, three used Harleys were selling for every new one.\n\nWould you buy a motorcycle new or used?\n\nFull story: https://www.youtube.com/watch?v=ZJi_SrRNLRc"
+ },
+ {
+  "date": "5 Jan 2027",
+  "time": "22:30",
+  "link": "",
+  "text": "Quick question for everyone:\n\nWhat is one thing your parents bought that almost nobody buys anymore?\n\nThe best answers might become our next videos."
+ },
+ {
+  "date": "6 Jan 2027",
+  "time": "22:30",
+  "link": "VIDEO 04 (cafeterias): find its YouTube id in Studio once public on 6 Jan",
+  "text": "Fast food usually gets the blame for killing the cafeteria. But the numbers tell a different story.\n\nBetween 1995 and 1999, one big cafeteria chain's sales went up almost 20%, while its profit fell more than 20%.\n\nWhat was always on your tray, and in which town?\n\nFull story: <LINK>"
+ },
+ {
+  "date": "7 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=ZoyO6bYZ8iU",
+  "text": "In 1909, America bought one new piano for every 248 people.\n\nToday it's about one for every 19,000.\n\nPeople still want to play. They just don't want 800 pounds of wood and iron in the front room. Digital pianos now outsell acoustic ones more than 10 to 1.\n\nDo you play?\n\nFull story: https://www.youtube.com/watch?v=ZoyO6bYZ8iU"
+ },
+ {
+  "date": "8 Jan 2027",
+  "time": "22:30",
+  "link": "https://www.youtube.com/watch?v=AJ90YFPLneE",
+  "text": "A king size waterbed held around 200 gallons of water. That's more than 1,600 pounds on your bedroom floor.\n\nYou filled it with a garden hose, heated it all year, and your landlord might ban it.\n\nAnd in 1987, more than 1 in 5 new mattresses in America was a waterbed anyway.\n\nFull story: https://www.youtube.com/watch?v=AJ90YFPLneE"
+ },
+ {
+  "date": "9 Jan 2027",
+  "time": "22:30",
+  "link": "VIDEO 05 (motels): find its YouTube id in Studio once public on 9 Jan",
+  "text": "The Interstates started in 1956. But the number of American motels kept climbing until 1964.\n\nSo the new highway is only part of the story of the roadside motel. The rest is about money: what a room cost to build, and why lenders liked the chains.\n\nWhich motel do you still remember, and what was on the sign?\n\nFull story: <LINK>"
+ },
+ {
+  "date": "10 Jan 2027",
+  "time": "22:30",
+  "link": "",
+  "text": "Which store from your childhood is gone now?\n\nTell us the name and the town. We read every answer."
+ }
 ]

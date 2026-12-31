@@ -109,7 +109,7 @@
   },
   {
    "text": "Was there a piano in your house growing up? Did anyone actually play it, and where is it now?",
-   "status": "approved by user"
+   "status": "posted 31 Dec"
   },
   {
    "text": "Did your family ever eat at a cafeteria like Luby's, Morrison's or K&W? What was always on your tray?",
@@ -121,7 +121,7 @@
   },
   {
    "text": "Did your dad or uncle have a little Honda motorcycle in the garage in the 70s? What happened to it?",
-   "status": "approved by user"
+   "status": "posted 31 Dec"
   }
  ],
  "rule": "Post as the Bought And Gone page. No links in groups. Read each group's rules first and only post what fits the group's topic. Up to 2 group posts per night, each a different question in a different group; never the same text twice on one day. New questions in the same style (a nostalgia question, no link, no claim of personal memory) are fine. Join 3-4 more US groups per night until about 25 (nostalgia, 60s-80s, baby boomers, Gen X, old stores, road trips, vintage cars/motorcycles); skip groups run from outside the US. Answer participant questions honestly as the page; skip a group if it asks for personal details. Reply kindly to comments on our group posts. Comment as the page on posts from followed pages when we have a true, related fact (no links), at most 3 comments a night. When joining new groups, prefer big English-language groups (ideally 1M+ members) on wider topics too: history, facts, classic cars, business stories, Americana. Skip groups based outside the US/UK. Promotion groups (promo_groups) allow links: share one new video or Reel per group every 2-3 days, different text each time. Never join sub-for-sub or view-for-view exchanges. Business groups: share business lessons from our stories (e.g. Baldwin turned into a finance company, Waterbed City renamed itself), with a question; check each group's rules for links first.",
@@ -154,6 +154,18 @@
    "group": "YouTube Promotion & Growth",
    "post": "waterbed video link",
    "date": "30 Dec 09:10",
+   "status": "live"
+  },
+  {
+   "group": "Baby Boomers (1946 to 1964) (165K)",
+   "post": 1,
+   "date": "31 Dec 2026 22:25",
+   "status": "pending admin approval"
+  },
+  {
+   "group": "Back to the 70s (240K)",
+   "post": 4,
+   "date": "31 Dec 2026 22:30",
    "status": "live"
   }
  ],
