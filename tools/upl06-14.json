@@ -75,7 +75,9 @@
   "cap": "captions-07.srt",
   "set": "07",
   "pl": "Fun and Free Time",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "jngzaizlMwE"
  },
  {
   "file": "short-29.mp4",
@@ -88,7 +90,10 @@
   "cap": null,
   "set": "07",
   "pl": "Fun and Free Time",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "iVWCVTXPuWM",
+  "related_todo": "link to jngzaizlMwE after 16 Jan"
  },
  {
   "file": "short-30.mp4",
@@ -101,7 +106,10 @@
   "cap": null,
   "set": "07",
   "pl": "Fun and Free Time",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "GI7NE1iG2RA",
+  "related_todo": "link to jngzaizlMwE after 16 Jan"
  },
  {
   "file": "short-31.mp4",
@@ -114,7 +122,10 @@
   "cap": null,
   "set": "07",
   "pl": "Fun and Free Time",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "-7c2x-w_lmA",
+  "related_todo": "link to jngzaizlMwE after 16 Jan"
  },
  {
   "file": "video-08.mp4",
@@ -127,7 +138,9 @@
   "cap": "captions-08.srt",
   "set": "08",
   "pl": "Stores and Shopping",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "GzkcPlGq66U"
  },
  {
   "file": "short-32.mp4",
@@ -140,7 +153,10 @@
   "cap": null,
   "set": "08",
   "pl": "Stores and Shopping",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "d2OJOf5IPME",
+  "related_todo": "link to GzkcPlGq66U after 20 Jan"
  },
  {
   "file": "short-33.mp4",
@@ -153,7 +169,10 @@
   "cap": null,
   "set": "08",
   "pl": "Stores and Shopping",
-  "upload_day": "Dec 31"
+  "upload_day": "Dec 31",
+  "done": true,
+  "id": "HktZtBYdW-M",
+  "related_todo": "link to GzkcPlGq66U after 20 Jan"
  },
  {
   "file": "short-34.mp4",
