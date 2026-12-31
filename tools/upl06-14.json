@@ -77,7 +77,9 @@
   "pl": "Fun and Free Time",
   "upload_day": "Dec 31",
   "done": true,
-  "id": "jngzaizlMwE"
+  "id": "jngzaizlMwE",
+  "captions_done": true,
+  "endscreen_done": true
  },
  {
   "file": "short-29.mp4",
@@ -140,7 +142,9 @@
   "pl": "Stores and Shopping",
   "upload_day": "Dec 31",
   "done": true,
-  "id": "GzkcPlGq66U"
+  "id": "GzkcPlGq66U",
+  "captions_done": true,
+  "endscreen_done": true
  },
  {
   "file": "short-32.mp4",
