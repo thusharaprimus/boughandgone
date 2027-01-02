@@ -189,7 +189,10 @@
   "cap": null,
   "set": "08",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "4SuRSemiFbg",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-09.mp4",
@@ -202,7 +205,9 @@
   "cap": "captions-09.srt",
   "set": "09",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "E8PEBLFdk9k"
  },
  {
   "file": "short-35.mp4",
@@ -215,7 +220,10 @@
   "cap": null,
   "set": "09",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "V_ITO3OyVjA",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-36.mp4",
@@ -228,7 +236,10 @@
   "cap": null,
   "set": "09",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "NB79PrxmDik",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-37.mp4",
@@ -241,7 +252,10 @@
   "cap": null,
   "set": "09",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "kpeVaCXpkqg",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-10.mp4",
@@ -254,7 +268,9 @@
   "cap": "captions-10.srt",
   "set": "10",
   "pl": "Cars and Travel",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "BJFE-wLkjtg"
  },
  {
   "file": "short-38.mp4",
@@ -267,7 +283,10 @@
   "cap": null,
   "set": "10",
   "pl": "Cars and Travel",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "5TWY-UvzUCQ",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-39.mp4",
@@ -280,7 +299,10 @@
   "cap": null,
   "set": "10",
   "pl": "Cars and Travel",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "woFYMltFl-M",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-40.mp4",
@@ -293,7 +315,10 @@
   "cap": null,
   "set": "10",
   "pl": "Cars and Travel",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "whgG0Xgbbus",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-11.mp4",
@@ -306,7 +331,9 @@
   "cap": "captions-11.srt",
   "set": "11",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "EBU72JPNIbY"
  },
  {
   "file": "short-41.mp4",
@@ -319,7 +346,10 @@
   "cap": null,
   "set": "11",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "escasTvbrEo",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-42.mp4",
@@ -332,7 +362,10 @@
   "cap": null,
   "set": "11",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "Ga7nwLcf5v0",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-43.mp4",
@@ -345,7 +378,10 @@
   "cap": null,
   "set": "11",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "3INuSt-k3Ow",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-12.mp4",
@@ -358,7 +394,9 @@
   "cap": "captions-12.srt",
   "set": "12",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 1"
+  "upload_day": "Jan 1",
+  "done": true,
+  "id": "zMDybjFDuj4"
  },
  {
   "file": "short-44.mp4",
