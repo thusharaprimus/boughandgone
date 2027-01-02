@@ -42,3 +42,6 @@ Built-in browser tab tab-2 (resize 1300x950). Page: https://www.facebook.com/pro
 
 ## Note (30 Dec): Related video
 The Related video list shows only PUBLIC videos. A Short can be linked to its long video only after the long video goes public. Items with `related_todo` in upl06-14.json still need this.
+
+## Note (2 Jan): captions and end screens still needed
+Videos 09-14 are uploaded (see ids in upl06-14.json). Add captions (captions-NN.srt) and the end screen to each in the next run. Studio frame in the smaller pane is 740x540: scale the old 935x683 coordinates by 0.79.
