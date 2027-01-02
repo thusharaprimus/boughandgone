@@ -409,7 +409,10 @@
   "cap": null,
   "set": "12",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "Ki64o-6jtd4",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-45.mp4",
@@ -422,7 +425,10 @@
   "cap": null,
   "set": "12",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "8wVZVQVh2_g",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-46.mp4",
@@ -435,7 +441,10 @@
   "cap": null,
   "set": "12",
   "pl": "Stores and Shopping",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "BwmrpWv5rnk",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-13.mp4",
@@ -448,7 +457,9 @@
   "cap": "captions-13.srt",
   "set": "13",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "nWCPk4CJJQI"
  },
  {
   "file": "short-47.mp4",
@@ -461,7 +472,10 @@
   "cap": null,
   "set": "13",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "IdSptBOQaNM",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-48.mp4",
@@ -474,7 +488,10 @@
   "cap": null,
   "set": "13",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "CAKMLds4FbI",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-49.mp4",
@@ -487,7 +504,10 @@
   "cap": null,
   "set": "13",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "SaP2RrsRdXM",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "video-14.mp4",
@@ -500,7 +520,9 @@
   "cap": "captions-14.srt",
   "set": "14",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "FhYYKgK67FI"
  },
  {
   "file": "short-50.mp4",
@@ -513,7 +535,10 @@
   "cap": null,
   "set": "14",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "SOAbLCduopY",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-51.mp4",
@@ -526,7 +551,10 @@
   "cap": null,
   "set": "14",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "QSNpgwE3Ox8",
+  "related_todo": "link to its set long video once public"
  },
  {
   "file": "short-52.mp4",
@@ -539,6 +567,9 @@
   "cap": null,
   "set": "14",
   "pl": "Food and Restaurants",
-  "upload_day": "Jan 2"
+  "upload_day": "Jan 2",
+  "done": true,
+  "id": "zisV-Ek5FOM",
+  "related_todo": "link to its set long video once public"
  }
 ]
